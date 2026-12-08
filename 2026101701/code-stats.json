@@ -1,0 +1,6370 @@
+[
+  {
+    "path": ".github/codeql/codeql-config.yml",
+    "language": "YAML",
+    "lines": 9,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": ".github/pull_request_template.md",
+    "language": "Markdown",
+    "lines": 26,
+    "code_lines": 19,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": ".github/workflows/check.yml",
+    "language": "YAML",
+    "lines": 260,
+    "code_lines": 211,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "CHANGELOG.md",
+    "language": "Markdown",
+    "lines": 218,
+    "code_lines": 192,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "CLAUDE.md",
+    "language": "Markdown",
+    "lines": 411,
+    "code_lines": 361,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "README.md",
+    "language": "Markdown",
+    "lines": 39,
+    "code_lines": 26,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/accounting.rst",
+    "language": "reStructuredText",
+    "lines": 104,
+    "code_lines": 86,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/auditing.rst",
+    "language": "reStructuredText",
+    "lines": 101,
+    "code_lines": 86,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/backend.rst",
+    "language": "reStructuredText",
+    "lines": 18,
+    "code_lines": 16,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/common.rst",
+    "language": "reStructuredText",
+    "lines": 356,
+    "code_lines": 323,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/dashboard.rst",
+    "language": "reStructuredText",
+    "lines": 28,
+    "code_lines": 23,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/governance.rst",
+    "language": "reStructuredText",
+    "lines": 47,
+    "code_lines": 37,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/help.rst",
+    "language": "reStructuredText",
+    "lines": 58,
+    "code_lines": 46,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/memberpress.rst",
+    "language": "reStructuredText",
+    "lines": 915,
+    "code_lines": 820,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/membership.rst",
+    "language": "reStructuredText",
+    "lines": 394,
+    "code_lines": 339,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/metrics.rst",
+    "language": "reStructuredText",
+    "lines": 156,
+    "code_lines": 126,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/notes.rst",
+    "language": "reStructuredText",
+    "lines": 118,
+    "code_lines": 103,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/pages.rst",
+    "language": "reStructuredText",
+    "lines": 43,
+    "code_lines": 36,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/retention.rst",
+    "language": "reStructuredText",
+    "lines": 135,
+    "code_lines": 110,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/scheduling.rst",
+    "language": "reStructuredText",
+    "lines": 88,
+    "code_lines": 71,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/userprofile.rst",
+    "language": "reStructuredText",
+    "lines": 28,
+    "code_lines": 25,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/apps/volunteering.rst",
+    "language": "reStructuredText",
+    "lines": 1062,
+    "code_lines": 953,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/architecture.rst",
+    "language": "reStructuredText",
+    "lines": 172,
+    "code_lines": 156,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/conf.py",
+    "language": "Python",
+    "lines": 63,
+    "code_lines": 46,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "docs/conventions.rst",
+    "language": "reStructuredText",
+    "lines": 155,
+    "code_lines": 127,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "docs/index.rst",
+    "language": "reStructuredText",
+    "lines": 35,
+    "code_lines": 31,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/runner/README.md",
+    "language": "Markdown",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/runner/docker-compose.yml",
+    "language": "YAML",
+    "lines": 18,
+    "code_lines": 17,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/terraform/.terraform.lock.hcl",
+    "language": "Terraform",
+    "lines": 88,
+    "code_lines": 84,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/terraform/README.md",
+    "language": "Markdown",
+    "lines": 164,
+    "code_lines": 135,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/terraform/app.tf",
+    "language": "Terraform",
+    "lines": 299,
+    "code_lines": 280,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/terraform/backend.tf",
+    "language": "Terraform",
+    "lines": 14,
+    "code_lines": 13,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/terraform/database.tf",
+    "language": "Terraform",
+    "lines": 38,
+    "code_lines": 33,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/terraform/dns.tf",
+    "language": "Terraform",
+    "lines": 22,
+    "code_lines": 20,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/terraform/outputs.tf",
+    "language": "Terraform",
+    "lines": 20,
+    "code_lines": 17,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/terraform/providers.tf",
+    "language": "Terraform",
+    "lines": 18,
+    "code_lines": 15,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/terraform/relay.tf",
+    "language": "Terraform",
+    "lines": 115,
+    "code_lines": 105,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/terraform/uptime.tf",
+    "language": "Terraform",
+    "lines": 58,
+    "code_lines": 52,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/terraform/variables.tf",
+    "language": "Terraform",
+    "lines": 135,
+    "code_lines": 115,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "infra/terraform/versions.tf",
+    "language": "Terraform",
+    "lines": 22,
+    "code_lines": 21,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "pyproject.toml",
+    "language": "TOML",
+    "lines": 319,
+    "code_lines": 275,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "pytest.ini",
+    "language": "INI",
+    "lines": 6,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/accounting/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/accounting/admin.py",
+    "language": "Python",
+    "lines": 32,
+    "code_lines": 18,
+    "functions": 0,
+    "classes": 5
+  },
+  {
+    "path": "src/weyfinder/accounting/apps.py",
+    "language": "Python",
+    "lines": 9,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/accounting/migrations/0001_initial.py",
+    "language": "Python",
+    "lines": 47,
+    "code_lines": 42,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/accounting/migrations/0002_taxrate_sku_taxrateversion.py",
+    "language": "Python",
+    "lines": 62,
+    "code_lines": 58,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/accounting/migrations/0003_gateway_alter_transaction_gateway.py",
+    "language": "Python",
+    "lines": 40,
+    "code_lines": 36,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/accounting/migrations/0004_sku_gift_aidable_transaction_billing_address_county_and_more.py",
+    "language": "Python",
+    "lines": 71,
+    "code_lines": 67,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/accounting/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/accounting/models.py",
+    "language": "Python",
+    "lines": 152,
+    "code_lines": 118,
+    "functions": 6,
+    "classes": 5
+  },
+  {
+    "path": "src/weyfinder/accounting/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/accounting/tests/test_models.py",
+    "language": "Python",
+    "lines": 162,
+    "code_lines": 116,
+    "functions": 13,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/apps.py",
+    "language": "Python",
+    "lines": 15,
+    "code_lines": 9,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/auditing/group_permissions.py",
+    "language": "Python",
+    "lines": 14,
+    "code_lines": 10,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/menu.py",
+    "language": "Python",
+    "lines": 20,
+    "code_lines": 16,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/migrations/0001_initial.py",
+    "language": "Python",
+    "lines": 41,
+    "code_lines": 36,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/auditing/migrations/0002_auditevent_app_label.py",
+    "language": "Python",
+    "lines": 18,
+    "code_lines": 14,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/auditing/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/models.py",
+    "language": "Python",
+    "lines": 43,
+    "code_lines": 32,
+    "functions": 1,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/auditing/templates/auditing/audit_event.html",
+    "language": "HTML templates",
+    "lines": 45,
+    "code_lines": 44,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/templates/auditing/audit_log.html",
+    "language": "HTML templates",
+    "lines": 9,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/tests/conftest.py",
+    "language": "Python",
+    "lines": 6,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/tests/test_menu.py",
+    "language": "Python",
+    "lines": 46,
+    "code_lines": 31,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/tests/test_models.py",
+    "language": "Python",
+    "lines": 56,
+    "code_lines": 37,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/tests/test_utils.py",
+    "language": "Python",
+    "lines": 54,
+    "code_lines": 37,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/tests/test_views.py",
+    "language": "Python",
+    "lines": 365,
+    "code_lines": 250,
+    "functions": 28,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/urls.py",
+    "language": "Python",
+    "lines": 13,
+    "code_lines": 10,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/utils.py",
+    "language": "Python",
+    "lines": 30,
+    "code_lines": 24,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/auditing/views.py",
+    "language": "Python",
+    "lines": 272,
+    "code_lines": 223,
+    "functions": 13,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/backend/__init__.py",
+    "language": "Python",
+    "lines": 13,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/backend/allauth_urls.py",
+    "language": "Python",
+    "lines": 44,
+    "code_lines": 37,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/backend/asgi.py",
+    "language": "Python",
+    "lines": 15,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/backend/celery.py",
+    "language": "Python",
+    "lines": 17,
+    "code_lines": 11,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/backend/settings.py",
+    "language": "Python",
+    "lines": 311,
+    "code_lines": 278,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/backend/urls.py",
+    "language": "Python",
+    "lines": 47,
+    "code_lines": 41,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/backend/wsgi.py",
+    "language": "Python",
+    "lines": 15,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/apps.py",
+    "language": "Python",
+    "lines": 21,
+    "code_lines": 15,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/common/audit.py",
+    "language": "Python",
+    "lines": 42,
+    "code_lines": 31,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/auth_adapters.py",
+    "language": "Python",
+    "lines": 45,
+    "code_lines": 35,
+    "functions": 2,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/common/checks.py",
+    "language": "Python",
+    "lines": 219,
+    "code_lines": 184,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/currency.py",
+    "language": "Python",
+    "lines": 6,
+    "code_lines": 4,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/dates.py",
+    "language": "Python",
+    "lines": 45,
+    "code_lines": 32,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/deploy_checks.py",
+    "language": "Python",
+    "lines": 62,
+    "code_lines": 50,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/email.py",
+    "language": "Python",
+    "lines": 82,
+    "code_lines": 69,
+    "functions": 4,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/common/encrypted_id.py",
+    "language": "Python",
+    "lines": 39,
+    "code_lines": 25,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/filters.py",
+    "language": "Python",
+    "lines": 156,
+    "code_lines": 121,
+    "functions": 20,
+    "classes": 4
+  },
+  {
+    "path": "src/weyfinder/common/forms.py",
+    "language": "Python",
+    "lines": 14,
+    "code_lines": 10,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/common/group_permissions.py",
+    "language": "Python",
+    "lines": 19,
+    "code_lines": 14,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/group_sync.py",
+    "language": "Python",
+    "lines": 127,
+    "code_lines": 94,
+    "functions": 5,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/common/groups.py",
+    "language": "Python",
+    "lines": 73,
+    "code_lines": 51,
+    "functions": 3,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/common/management/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/management/commands/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/management/commands/sync_groups.py",
+    "language": "Python",
+    "lines": 21,
+    "code_lines": 15,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/masking.py",
+    "language": "Python",
+    "lines": 47,
+    "code_lines": 34,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/menu.py",
+    "language": "Python",
+    "lines": 258,
+    "code_lines": 199,
+    "functions": 29,
+    "classes": 4
+  },
+  {
+    "path": "src/weyfinder/common/migrations/0001_register_group_sync_reconciliation.py",
+    "language": "Python",
+    "lines": 49,
+    "code_lines": 37,
+    "functions": 2,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/common/migrations/0002_initial.py",
+    "language": "Python",
+    "lines": 20,
+    "code_lines": 15,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/common/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/models.py",
+    "language": "Python",
+    "lines": 16,
+    "code_lines": 11,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/common/page_context.py",
+    "language": "Python",
+    "lines": 114,
+    "code_lines": 91,
+    "functions": 8,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/common/redirects.py",
+    "language": "Python",
+    "lines": 40,
+    "code_lines": 30,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/singleton.py",
+    "language": "Python",
+    "lines": 20,
+    "code_lines": 14,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/common/tables.py",
+    "language": "Python",
+    "lines": 313,
+    "code_lines": 252,
+    "functions": 31,
+    "classes": 8
+  },
+  {
+    "path": "src/weyfinder/common/tasks.py",
+    "language": "Python",
+    "lines": 38,
+    "code_lines": 26,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/layouts/_breadcrumb.html",
+    "language": "HTML templates",
+    "lines": 14,
+    "code_lines": 14,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/layouts/_footer.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 23,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/layouts/_navbar.html",
+    "language": "HTML templates",
+    "lines": 86,
+    "code_lines": 85,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/layouts/_public_footer.html",
+    "language": "HTML templates",
+    "lines": 51,
+    "code_lines": 51,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/layouts/_public_header.html",
+    "language": "HTML templates",
+    "lines": 26,
+    "code_lines": 25,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/layouts/_public_navbar.html",
+    "language": "HTML templates",
+    "lines": 114,
+    "code_lines": 114,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/layouts/_sidebar.html",
+    "language": "HTML templates",
+    "lines": 32,
+    "code_lines": 32,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/layouts/authenticated.html",
+    "language": "HTML templates",
+    "lines": 56,
+    "code_lines": 51,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/layouts/email.html",
+    "language": "HTML templates",
+    "lines": 58,
+    "code_lines": 58,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/layouts/public.html",
+    "language": "HTML templates",
+    "lines": 46,
+    "code_lines": 40,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/layouts/unauthenticated.html",
+    "language": "HTML templates",
+    "lines": 38,
+    "code_lines": 33,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/pages/access_matrix.html",
+    "language": "HTML templates",
+    "lines": 55,
+    "code_lines": 54,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/pages/paginated_table.html",
+    "language": "HTML templates",
+    "lines": 9,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/pages/permission_access.html",
+    "language": "HTML templates",
+    "lines": 60,
+    "code_lines": 59,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/pages/user_access.html",
+    "language": "HTML templates",
+    "lines": 77,
+    "code_lines": 76,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_dashboard_greeting.html",
+    "language": "HTML templates",
+    "lines": 7,
+    "code_lines": 7,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_funnel_chart.html",
+    "language": "HTML templates",
+    "lines": 54,
+    "code_lines": 51,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_paginated_table.html",
+    "language": "HTML templates",
+    "lines": 44,
+    "code_lines": 44,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_stat_tile.html",
+    "language": "HTML templates",
+    "lines": 13,
+    "code_lines": 13,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_stat_tile_chart.html",
+    "language": "HTML templates",
+    "lines": 35,
+    "code_lines": 34,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_stat_tile_count.html",
+    "language": "HTML templates",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_stat_tile_pie.html",
+    "language": "HTML templates",
+    "lines": 19,
+    "code_lines": 18,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_stat_tiles.html",
+    "language": "HTML templates",
+    "lines": 5,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_table.html",
+    "language": "HTML templates",
+    "lines": 6,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_table_action_cell.html",
+    "language": "HTML templates",
+    "lines": 17,
+    "code_lines": 16,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_table_body.html",
+    "language": "HTML templates",
+    "lines": 32,
+    "code_lines": 32,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_table_cell.html",
+    "language": "HTML templates",
+    "lines": 15,
+    "code_lines": 14,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_table_header.html",
+    "language": "HTML templates",
+    "lines": 74,
+    "code_lines": 74,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_table_person_cell.html",
+    "language": "HTML templates",
+    "lines": 24,
+    "code_lines": 23,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_table_pills_cell.html",
+    "language": "HTML templates",
+    "lines": 7,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/_toolbar_button.html",
+    "language": "HTML templates",
+    "lines": 42,
+    "code_lines": 41,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/attrs.html",
+    "language": "HTML templates",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/div.html",
+    "language": "HTML templates",
+    "lines": 10,
+    "code_lines": 10,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/errors/list/default.html",
+    "language": "HTML templates",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/errors/list/ul.html",
+    "language": "HTML templates",
+    "lines": 7,
+    "code_lines": 7,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/field.html",
+    "language": "HTML templates",
+    "lines": 8,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/label.html",
+    "language": "HTML templates",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/widgets/attrs.html",
+    "language": "HTML templates",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/widgets/checkbox.html",
+    "language": "HTML templates",
+    "lines": 3,
+    "code_lines": 3,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/widgets/date.html",
+    "language": "HTML templates",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/widgets/datetime.html",
+    "language": "HTML templates",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/widgets/email.html",
+    "language": "HTML templates",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/widgets/hidden.html",
+    "language": "HTML templates",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/widgets/select.html",
+    "language": "HTML templates",
+    "lines": 13,
+    "code_lines": 13,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/widgets/select_option.html",
+    "language": "HTML templates",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/widgets/text.html",
+    "language": "HTML templates",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templates/common/widgets/forms/widgets/textarea.html",
+    "language": "HTML templates",
+    "lines": 2,
+    "code_lines": 2,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templatetags/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templatetags/currency.py",
+    "language": "Python",
+    "lines": 9,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templatetags/masking.py",
+    "language": "Python",
+    "lines": 10,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/templatetags/tables.py",
+    "language": "Python",
+    "lines": 52,
+    "code_lines": 35,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/conftest.py",
+    "language": "Python",
+    "lines": 89,
+    "code_lines": 63,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_audit.py",
+    "language": "Python",
+    "lines": 159,
+    "code_lines": 110,
+    "functions": 16,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_auth_adapters.py",
+    "language": "Python",
+    "lines": 102,
+    "code_lines": 78,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_checks.py",
+    "language": "Python",
+    "lines": 220,
+    "code_lines": 161,
+    "functions": 19,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_currency.py",
+    "language": "Python",
+    "lines": 18,
+    "code_lines": 11,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_dates.py",
+    "language": "Python",
+    "lines": 53,
+    "code_lines": 34,
+    "functions": 8,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_deploy_checks.py",
+    "language": "Python",
+    "lines": 66,
+    "code_lines": 46,
+    "functions": 8,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_email.py",
+    "language": "Python",
+    "lines": 119,
+    "code_lines": 87,
+    "functions": 8,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_encrypted_id.py",
+    "language": "Python",
+    "lines": 34,
+    "code_lines": 20,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_filters.py",
+    "language": "Python",
+    "lines": 182,
+    "code_lines": 124,
+    "functions": 19,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_forms.py",
+    "language": "Python",
+    "lines": 98,
+    "code_lines": 60,
+    "functions": 5,
+    "classes": 5
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_group_sync.py",
+    "language": "Python",
+    "lines": 228,
+    "code_lines": 161,
+    "functions": 20,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_groups.py",
+    "language": "Python",
+    "lines": 163,
+    "code_lines": 117,
+    "functions": 10,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_masking.py",
+    "language": "Python",
+    "lines": 46,
+    "code_lines": 28,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_menu.py",
+    "language": "Python",
+    "lines": 252,
+    "code_lines": 178,
+    "functions": 20,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_migrations.py",
+    "language": "Python",
+    "lines": 46,
+    "code_lines": 32,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_page_context.py",
+    "language": "Python",
+    "lines": 154,
+    "code_lines": 99,
+    "functions": 19,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_public_navbar.py",
+    "language": "Python",
+    "lines": 75,
+    "code_lines": 54,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_redirects.py",
+    "language": "Python",
+    "lines": 41,
+    "code_lines": 25,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_tables.py",
+    "language": "Python",
+    "lines": 350,
+    "code_lines": 232,
+    "functions": 37,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_tasks.py",
+    "language": "Python",
+    "lines": 29,
+    "code_lines": 20,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_templatetags_tables.py",
+    "language": "Python",
+    "lines": 105,
+    "code_lines": 66,
+    "functions": 12,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_tiles.py",
+    "language": "Python",
+    "lines": 165,
+    "code_lines": 100,
+    "functions": 20,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_urls.py",
+    "language": "Python",
+    "lines": 24,
+    "code_lines": 14,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tests/test_views.py",
+    "language": "Python",
+    "lines": 363,
+    "code_lines": 264,
+    "functions": 25,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/tiles.py",
+    "language": "Python",
+    "lines": 231,
+    "code_lines": 185,
+    "functions": 25,
+    "classes": 6
+  },
+  {
+    "path": "src/weyfinder/common/urls.py",
+    "language": "Python",
+    "lines": 31,
+    "code_lines": 23,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/common/views.py",
+    "language": "Python",
+    "lines": 178,
+    "code_lines": 150,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/dashboard/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/dashboard/apps.py",
+    "language": "Python",
+    "lines": 15,
+    "code_lines": 9,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/dashboard/group_permissions.py",
+    "language": "Python",
+    "lines": 28,
+    "code_lines": 24,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/dashboard/menu.py",
+    "language": "Python",
+    "lines": 16,
+    "code_lines": 13,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/dashboard/migrations/0001_initial.py",
+    "language": "Python",
+    "lines": 26,
+    "code_lines": 21,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/dashboard/migrations/0002_alter_dashboard_options.py",
+    "language": "Python",
+    "lines": 21,
+    "code_lines": 17,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/dashboard/migrations/0003_alter_dashboard_options.py",
+    "language": "Python",
+    "lines": 21,
+    "code_lines": 17,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/dashboard/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/dashboard/models.py",
+    "language": "Python",
+    "lines": 21,
+    "code_lines": 14,
+    "functions": 1,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/dashboard/templates/dashboard/member.html",
+    "language": "HTML templates",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/dashboard/templates/dashboard/trustee.html",
+    "language": "HTML templates",
+    "lines": 13,
+    "code_lines": 12,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/dashboard/templates/dashboard/volunteer.html",
+    "language": "HTML templates",
+    "lines": 13,
+    "code_lines": 12,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/dashboard/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/dashboard/tests/test_models.py",
+    "language": "Python",
+    "lines": 10,
+    "code_lines": 6,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/dashboard/tests/test_views.py",
+    "language": "Python",
+    "lines": 386,
+    "code_lines": 258,
+    "functions": 16,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/dashboard/urls.py",
+    "language": "Python",
+    "lines": 12,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/dashboard/views.py",
+    "language": "Python",
+    "lines": 144,
+    "code_lines": 119,
+    "functions": 8,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/governance/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/governance/admin.py",
+    "language": "Python",
+    "lines": 22,
+    "code_lines": 12,
+    "functions": 0,
+    "classes": 3
+  },
+  {
+    "path": "src/weyfinder/governance/apps.py",
+    "language": "Python",
+    "lines": 9,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/governance/migrations/0001_initial.py",
+    "language": "Python",
+    "lines": 88,
+    "code_lines": 83,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/governance/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/governance/models.py",
+    "language": "Python",
+    "lines": 82,
+    "code_lines": 60,
+    "functions": 4,
+    "classes": 4
+  },
+  {
+    "path": "src/weyfinder/governance/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/governance/tests/test_models.py",
+    "language": "Python",
+    "lines": 124,
+    "code_lines": 86,
+    "functions": 11,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/content.py",
+    "language": "Python",
+    "lines": 75,
+    "code_lines": 54,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/markdown_extensions.py",
+    "language": "Python",
+    "lines": 55,
+    "code_lines": 41,
+    "functions": 4,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/help/migrations/0001_initial.py",
+    "language": "Python",
+    "lines": 37,
+    "code_lines": 32,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/help/migrations/0002_delete_helppage.py",
+    "language": "Python",
+    "lines": 15,
+    "code_lines": 11,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/help/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/templates/help/_help_button.html",
+    "language": "HTML templates",
+    "lines": 7,
+    "code_lines": 7,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/templates/help/help_page.html",
+    "language": "HTML templates",
+    "lines": 18,
+    "code_lines": 17,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/templatetags/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/templatetags/help_tags.py",
+    "language": "Python",
+    "lines": 22,
+    "code_lines": 15,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/tests/conftest.py",
+    "language": "Python",
+    "lines": 7,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/tests/test_content.py",
+    "language": "Python",
+    "lines": 78,
+    "code_lines": 52,
+    "functions": 9,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/tests/test_content_integrity.py",
+    "language": "Python",
+    "lines": 54,
+    "code_lines": 41,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/tests/test_markdown_extensions.py",
+    "language": "Python",
+    "lines": 39,
+    "code_lines": 23,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/tests/test_templatetags.py",
+    "language": "Python",
+    "lines": 35,
+    "code_lines": 22,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/tests/test_views.py",
+    "language": "Python",
+    "lines": 53,
+    "code_lines": 35,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/urls.py",
+    "language": "Python",
+    "lines": 9,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/help/views.py",
+    "language": "Python",
+    "lines": 27,
+    "code_lines": 20,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/manage.py",
+    "language": "Python",
+    "lines": 23,
+    "code_lines": 18,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/admin.py",
+    "language": "Python",
+    "lines": 46,
+    "code_lines": 37,
+    "functions": 2,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/apps.py",
+    "language": "Python",
+    "lines": 19,
+    "code_lines": 12,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/db.py",
+    "language": "Python",
+    "lines": 33,
+    "code_lines": 25,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/db_backend/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/db_backend/base.py",
+    "language": "Python",
+    "lines": 24,
+    "code_lines": 16,
+    "functions": 0,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/memberpress/diagnostics.py",
+    "language": "Python",
+    "lines": 37,
+    "code_lines": 25,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/group_permissions.py",
+    "language": "Python",
+    "lines": 24,
+    "code_lines": 19,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/help/review-flags.md",
+    "language": "Markdown",
+    "lines": 36,
+    "code_lines": 26,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/management/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/management/commands/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/management/commands/memberpress_check.py",
+    "language": "Python",
+    "lines": 19,
+    "code_lines": 13,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/management/commands/memberpress_reset_dev_data.py",
+    "language": "Python",
+    "lines": 152,
+    "code_lines": 127,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/management/commands/memberpress_sync.py",
+    "language": "Python",
+    "lines": 34,
+    "code_lines": 28,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/migrations/0001_initial.py",
+    "language": "Python",
+    "lines": 38,
+    "code_lines": 33,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/migrations/0002_wppost_wppostmeta_syncedobject.py",
+    "language": "Python",
+    "lines": 62,
+    "code_lines": 58,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/migrations/0003_reviewflag.py",
+    "language": "Python",
+    "lines": 35,
+    "code_lines": 31,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/migrations/0004_register_memberpress_sync.py",
+    "language": "Python",
+    "lines": 47,
+    "code_lines": 36,
+    "functions": 2,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/migrations/0005_reviewflag_corrected_field_and_more.py",
+    "language": "Python",
+    "lines": 24,
+    "code_lines": 20,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/migrations/0006_discard_zero_value_orphaned_transactions.py",
+    "language": "Python",
+    "lines": 54,
+    "code_lines": 43,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/migrations/0007_widen_syncedobject_source.py",
+    "language": "Python",
+    "lines": 17,
+    "code_lines": 13,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/models.py",
+    "language": "Python",
+    "lines": 222,
+    "code_lines": 164,
+    "functions": 9,
+    "classes": 13
+  },
+  {
+    "path": "src/weyfinder/memberpress/routers.py",
+    "language": "Python",
+    "lines": 68,
+    "code_lines": 54,
+    "functions": 5,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/sync/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/sync/legacy_offline_payments.py",
+    "language": "Python",
+    "lines": 423,
+    "code_lines": 352,
+    "functions": 14,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/sync/manual_fixes.py",
+    "language": "Python",
+    "lines": 87,
+    "code_lines": 74,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/sync/members.py",
+    "language": "Python",
+    "lines": 741,
+    "code_lines": 617,
+    "functions": 25,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/memberpress/sync/memberships.py",
+    "language": "Python",
+    "lines": 606,
+    "code_lines": 507,
+    "functions": 21,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/memberpress/sync/packages.py",
+    "language": "Python",
+    "lines": 176,
+    "code_lines": 138,
+    "functions": 6,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/memberpress/sync/review.py",
+    "language": "Python",
+    "lines": 33,
+    "code_lines": 26,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/sync/upsert.py",
+    "language": "Python",
+    "lines": 112,
+    "code_lines": 97,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tasks.py",
+    "language": "Python",
+    "lines": 41,
+    "code_lines": 33,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/templates/memberpress/reconcile_transaction_form.html",
+    "language": "HTML templates",
+    "lines": 58,
+    "code_lines": 57,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/templates/memberpress/review_flag_form.html",
+    "language": "HTML templates",
+    "lines": 116,
+    "code_lines": 114,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/templates/memberpress/split_joint_title_form.html",
+    "language": "HTML templates",
+    "lines": 50,
+    "code_lines": 49,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/conftest.py",
+    "language": "Python",
+    "lines": 6,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_admin.py",
+    "language": "Python",
+    "lines": 74,
+    "code_lines": 50,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_db.py",
+    "language": "Python",
+    "lines": 34,
+    "code_lines": 20,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_db_backend.py",
+    "language": "Python",
+    "lines": 25,
+    "code_lines": 16,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_diagnostics.py",
+    "language": "Python",
+    "lines": 27,
+    "code_lines": 20,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_management_command.py",
+    "language": "Python",
+    "lines": 21,
+    "code_lines": 15,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_management_command_reset_dev_data.py",
+    "language": "Python",
+    "lines": 201,
+    "code_lines": 149,
+    "functions": 12,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_management_command_sync.py",
+    "language": "Python",
+    "lines": 50,
+    "code_lines": 42,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_migrations.py",
+    "language": "Python",
+    "lines": 129,
+    "code_lines": 91,
+    "functions": 9,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_models.py",
+    "language": "Python",
+    "lines": 165,
+    "code_lines": 113,
+    "functions": 14,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_review.py",
+    "language": "Python",
+    "lines": 97,
+    "code_lines": 65,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_routers.py",
+    "language": "Python",
+    "lines": 88,
+    "code_lines": 56,
+    "functions": 14,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_sync_legacy_offline_payments.py",
+    "language": "Python",
+    "lines": 536,
+    "code_lines": 393,
+    "functions": 38,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_sync_manual_fixes.py",
+    "language": "Python",
+    "lines": 87,
+    "code_lines": 63,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_sync_members.py",
+    "language": "Python",
+    "lines": 1022,
+    "code_lines": 756,
+    "functions": 68,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_sync_memberships.py",
+    "language": "Python",
+    "lines": 891,
+    "code_lines": 699,
+    "functions": 46,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_sync_memberships_transaction_values.py",
+    "language": "Python",
+    "lines": 199,
+    "code_lines": 169,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_sync_packages.py",
+    "language": "Python",
+    "lines": 303,
+    "code_lines": 239,
+    "functions": 17,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_tasks.py",
+    "language": "Python",
+    "lines": 47,
+    "code_lines": 38,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_tunnel.py",
+    "language": "Python",
+    "lines": 127,
+    "code_lines": 99,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_upsert.py",
+    "language": "Python",
+    "lines": 349,
+    "code_lines": 261,
+    "functions": 25,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_views.py",
+    "language": "Python",
+    "lines": 953,
+    "code_lines": 702,
+    "functions": 60,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_views_name_correction.py",
+    "language": "Python",
+    "lines": 176,
+    "code_lines": 135,
+    "functions": 9,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_views_phone_correction.py",
+    "language": "Python",
+    "lines": 154,
+    "code_lines": 118,
+    "functions": 8,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_views_reconcile_transaction.py",
+    "language": "Python",
+    "lines": 298,
+    "code_lines": 224,
+    "functions": 18,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tests/test_views_split_joint_title.py",
+    "language": "Python",
+    "lines": 795,
+    "code_lines": 635,
+    "functions": 39,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/tunnel.py",
+    "language": "Python",
+    "lines": 98,
+    "code_lines": 82,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/urls.py",
+    "language": "Python",
+    "lines": 23,
+    "code_lines": 20,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/memberpress/views.py",
+    "language": "Python",
+    "lines": 957,
+    "code_lines": 808,
+    "functions": 24,
+    "classes": 7
+  },
+  {
+    "path": "src/weyfinder/membership/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/admin.py",
+    "language": "Python",
+    "lines": 32,
+    "code_lines": 18,
+    "functions": 0,
+    "classes": 5
+  },
+  {
+    "path": "src/weyfinder/membership/apps.py",
+    "language": "Python",
+    "lines": 18,
+    "code_lines": 12,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/fixtures/packages.yaml",
+    "language": "YAML",
+    "lines": 89,
+    "code_lines": 89,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/group_permissions.py",
+    "language": "Python",
+    "lines": 27,
+    "code_lines": 23,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/group_rules.py",
+    "language": "Python",
+    "lines": 38,
+    "code_lines": 27,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/help/members.md",
+    "language": "Markdown",
+    "lines": 57,
+    "code_lines": 44,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/linking.py",
+    "language": "Python",
+    "lines": 64,
+    "code_lines": 44,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/menu.py",
+    "language": "Python",
+    "lines": 52,
+    "code_lines": 43,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/metrics.py",
+    "language": "Python",
+    "lines": 37,
+    "code_lines": 27,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0001_initial.py",
+    "language": "Python",
+    "lines": 133,
+    "code_lines": 128,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0002_rename_membershipmembers_membershipmember.py",
+    "language": "Python",
+    "lines": 16,
+    "code_lines": 12,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0003_alter_member_address_line_2_and_more.py",
+    "language": "Python",
+    "lines": 34,
+    "code_lines": 30,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0004_remove_membership_gift_aid_subscription_gift_aid.py",
+    "language": "Python",
+    "lines": 22,
+    "code_lines": 18,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0005_dashboard.py",
+    "language": "Python",
+    "lines": 19,
+    "code_lines": 15,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0006_alter_member_options.py",
+    "language": "Python",
+    "lines": 16,
+    "code_lines": 12,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0007_alter_membershipmember_unique_together_and_more.py",
+    "language": "Python",
+    "lines": 92,
+    "code_lines": 88,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0008_group_groupmember_and_more.py",
+    "language": "Python",
+    "lines": 87,
+    "code_lines": 83,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0009_remove_member_telephone_number_and_more.py",
+    "language": "Python",
+    "lines": 26,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0010_membershiptransaction_transaction_and_more.py",
+    "language": "Python",
+    "lines": 29,
+    "code_lines": 25,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0011_package_sku.py",
+    "language": "Python",
+    "lines": 21,
+    "code_lines": 17,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0012_populate_package_sku.py",
+    "language": "Python",
+    "lines": 59,
+    "code_lines": 44,
+    "functions": 2,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0013_remove_package_cost_alter_package_sku.py",
+    "language": "Python",
+    "lines": 28,
+    "code_lines": 24,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0014_remove_subscription_gift_aid_and_more.py",
+    "language": "Python",
+    "lines": 34,
+    "code_lines": 30,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0015_member_legacy_data_privacy_consent_at_and_more.py",
+    "language": "Python",
+    "lines": 31,
+    "code_lines": 27,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0016_alter_member_home_phone_number_and_more.py",
+    "language": "Python",
+    "lines": 23,
+    "code_lines": 19,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0017_member_joined_at_member_left_at.py",
+    "language": "Python",
+    "lines": 37,
+    "code_lines": 33,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0018_populate_member_joined_left.py",
+    "language": "Python",
+    "lines": 52,
+    "code_lines": 37,
+    "functions": 2,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0019_alter_member_first_name.py",
+    "language": "Python",
+    "lines": 17,
+    "code_lines": 13,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0020_package_unique_package_name.py",
+    "language": "Python",
+    "lines": 47,
+    "code_lines": 39,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/0021_alter_package_n_over_18s_alter_package_n_under_18s.py",
+    "language": "Python",
+    "lines": 22,
+    "code_lines": 18,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/membership/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/models.py",
+    "language": "Python",
+    "lines": 573,
+    "code_lines": 464,
+    "functions": 28,
+    "classes": 12
+  },
+  {
+    "path": "src/weyfinder/membership/signals.py",
+    "language": "Python",
+    "lines": 57,
+    "code_lines": 46,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/templates/membership/dashboard.html",
+    "language": "HTML templates",
+    "lines": 12,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/templates/membership/groups/group.html",
+    "language": "HTML templates",
+    "lines": 18,
+    "code_lines": 17,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/templates/membership/members/member.html",
+    "language": "HTML templates",
+    "lines": 138,
+    "code_lines": 137,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/conftest.py",
+    "language": "Python",
+    "lines": 111,
+    "code_lines": 86,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/test_group_rules.py",
+    "language": "Python",
+    "lines": 85,
+    "code_lines": 61,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/test_linking.py",
+    "language": "Python",
+    "lines": 119,
+    "code_lines": 82,
+    "functions": 10,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/test_menu.py",
+    "language": "Python",
+    "lines": 132,
+    "code_lines": 92,
+    "functions": 10,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/test_metrics.py",
+    "language": "Python",
+    "lines": 102,
+    "code_lines": 69,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/test_migrations.py",
+    "language": "Python",
+    "lines": 163,
+    "code_lines": 118,
+    "functions": 10,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/test_models.py",
+    "language": "Python",
+    "lines": 539,
+    "code_lines": 392,
+    "functions": 46,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/test_models_active.py",
+    "language": "Python",
+    "lines": 542,
+    "code_lines": 424,
+    "functions": 38,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/test_signals.py",
+    "language": "Python",
+    "lines": 79,
+    "code_lines": 57,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/test_views_dashboard.py",
+    "language": "Python",
+    "lines": 162,
+    "code_lines": 121,
+    "functions": 10,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/test_views_groups.py",
+    "language": "Python",
+    "lines": 81,
+    "code_lines": 59,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/test_views_members.py",
+    "language": "Python",
+    "lines": 463,
+    "code_lines": 326,
+    "functions": 32,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/tests/test_views_members_list.py",
+    "language": "Python",
+    "lines": 417,
+    "code_lines": 296,
+    "functions": 29,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/urls/__init__.py",
+    "language": "Python",
+    "lines": 5,
+    "code_lines": 3,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/urls/dashboard.py",
+    "language": "Python",
+    "lines": 9,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/urls/groups.py",
+    "language": "Python",
+    "lines": 9,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/urls/members.py",
+    "language": "Python",
+    "lines": 15,
+    "code_lines": 12,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/views/__init__.py",
+    "language": "Python",
+    "lines": 5,
+    "code_lines": 3,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/views/dashboard.py",
+    "language": "Python",
+    "lines": 72,
+    "code_lines": 60,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/views/groups.py",
+    "language": "Python",
+    "lines": 56,
+    "code_lines": 48,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/membership/views/members.py",
+    "language": "Python",
+    "lines": 496,
+    "code_lines": 414,
+    "functions": 18,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/metrics/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/apps.py",
+    "language": "Python",
+    "lines": 16,
+    "code_lines": 10,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/metrics/engine.py",
+    "language": "Python",
+    "lines": 49,
+    "code_lines": 36,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/metrics/group_permissions.py",
+    "language": "Python",
+    "lines": 14,
+    "code_lines": 10,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/management/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/management/commands/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/management/commands/capture_metrics.py",
+    "language": "Python",
+    "lines": 54,
+    "code_lines": 42,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/menu.py",
+    "language": "Python",
+    "lines": 19,
+    "code_lines": 15,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/migrations/0001_initial.py",
+    "language": "Python",
+    "lines": 25,
+    "code_lines": 20,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/metrics/migrations/0002_register_metrics_capture.py",
+    "language": "Python",
+    "lines": 63,
+    "code_lines": 47,
+    "functions": 3,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/metrics/migrations/0003_metricsnapshot_daily_granularity.py",
+    "language": "Python",
+    "lines": 31,
+    "code_lines": 26,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/metrics/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/models.py",
+    "language": "Python",
+    "lines": 38,
+    "code_lines": 29,
+    "functions": 1,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/metrics/queries.py",
+    "language": "Python",
+    "lines": 34,
+    "code_lines": 22,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/registry.py",
+    "language": "Python",
+    "lines": 71,
+    "code_lines": 53,
+    "functions": 3,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/metrics/retention.py",
+    "language": "Python",
+    "lines": 42,
+    "code_lines": 34,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tasks.py",
+    "language": "Python",
+    "lines": 21,
+    "code_lines": 14,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/templates/metrics/metric.html",
+    "language": "HTML templates",
+    "lines": 9,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/templates/metrics/metrics.html",
+    "language": "HTML templates",
+    "lines": 9,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tests/conftest.py",
+    "language": "Python",
+    "lines": 41,
+    "code_lines": 31,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tests/test_engine.py",
+    "language": "Python",
+    "lines": 138,
+    "code_lines": 94,
+    "functions": 11,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tests/test_management_command.py",
+    "language": "Python",
+    "lines": 72,
+    "code_lines": 49,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tests/test_menu.py",
+    "language": "Python",
+    "lines": 50,
+    "code_lines": 35,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tests/test_migrations.py",
+    "language": "Python",
+    "lines": 89,
+    "code_lines": 63,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tests/test_models.py",
+    "language": "Python",
+    "lines": 17,
+    "code_lines": 11,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tests/test_queries.py",
+    "language": "Python",
+    "lines": 97,
+    "code_lines": 63,
+    "functions": 11,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tests/test_registry.py",
+    "language": "Python",
+    "lines": 48,
+    "code_lines": 29,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tests/test_retention.py",
+    "language": "Python",
+    "lines": 96,
+    "code_lines": 69,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tests/test_tasks.py",
+    "language": "Python",
+    "lines": 26,
+    "code_lines": 17,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/tests/test_views.py",
+    "language": "Python",
+    "lines": 130,
+    "code_lines": 90,
+    "functions": 9,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/urls.py",
+    "language": "Python",
+    "lines": 12,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/metrics/views.py",
+    "language": "Python",
+    "lines": 92,
+    "code_lines": 71,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/notes/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/notes/admin.py",
+    "language": "Python",
+    "lines": 14,
+    "code_lines": 7,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/notes/apps.py",
+    "language": "Python",
+    "lines": 9,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/notes/forms.py",
+    "language": "Python",
+    "lines": 12,
+    "code_lines": 7,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/notes/migrations/0001_initial.py",
+    "language": "Python",
+    "lines": 42,
+    "code_lines": 37,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/notes/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/notes/models.py",
+    "language": "Python",
+    "lines": 59,
+    "code_lines": 42,
+    "functions": 3,
+    "classes": 3
+  },
+  {
+    "path": "src/weyfinder/notes/templates/notes/_notes.html",
+    "language": "HTML templates",
+    "lines": 52,
+    "code_lines": 52,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/notes/templatetags/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/notes/templatetags/notes.py",
+    "language": "Python",
+    "lines": 69,
+    "code_lines": 55,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/notes/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/notes/tests/conftest.py",
+    "language": "Python",
+    "lines": 25,
+    "code_lines": 19,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/notes/tests/test_models.py",
+    "language": "Python",
+    "lines": 57,
+    "code_lines": 39,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/notes/tests/test_templatetags_notes.py",
+    "language": "Python",
+    "lines": 92,
+    "code_lines": 64,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/notes/tests/test_views.py",
+    "language": "Python",
+    "lines": 197,
+    "code_lines": 138,
+    "functions": 13,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/notes/urls.py",
+    "language": "Python",
+    "lines": 10,
+    "code_lines": 7,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/notes/views.py",
+    "language": "Python",
+    "lines": 76,
+    "code_lines": 56,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/pages/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/pages/apps.py",
+    "language": "Python",
+    "lines": 9,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/pages/licences.py",
+    "language": "Python",
+    "lines": 96,
+    "code_lines": 75,
+    "functions": 2,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/pages/migrations/0001_initial.py",
+    "language": "Python",
+    "lines": 37,
+    "code_lines": 32,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/pages/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/pages/models.py",
+    "language": "Python",
+    "lines": 14,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/pages/templates/pages/about.html",
+    "language": "HTML templates",
+    "lines": 104,
+    "code_lines": 103,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/pages/templates/pages/public_page.html",
+    "language": "HTML templates",
+    "lines": 16,
+    "code_lines": 14,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/pages/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/pages/tests/conftest.py",
+    "language": "Python",
+    "lines": 6,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/pages/tests/test_licences.py",
+    "language": "Python",
+    "lines": 67,
+    "code_lines": 50,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/pages/tests/test_views.py",
+    "language": "Python",
+    "lines": 69,
+    "code_lines": 49,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/pages/urls.py",
+    "language": "Python",
+    "lines": 10,
+    "code_lines": 7,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/pages/views.py",
+    "language": "Python",
+    "lines": 30,
+    "code_lines": 24,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/apps.py",
+    "language": "Python",
+    "lines": 15,
+    "code_lines": 9,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/retention/engine.py",
+    "language": "Python",
+    "lines": 129,
+    "code_lines": 99,
+    "functions": 4,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/retention/group_permissions.py",
+    "language": "Python",
+    "lines": 14,
+    "code_lines": 10,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/management/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/management/commands/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/management/commands/run_retention_reaper.py",
+    "language": "Python",
+    "lines": 26,
+    "code_lines": 19,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/menu.py",
+    "language": "Python",
+    "lines": 19,
+    "code_lines": 15,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/migrations/0001_register_retention_reaper.py",
+    "language": "Python",
+    "lines": 48,
+    "code_lines": 36,
+    "functions": 2,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/retention/migrations/0002_initial.py",
+    "language": "Python",
+    "lines": 36,
+    "code_lines": 31,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/retention/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/models.py",
+    "language": "Python",
+    "lines": 36,
+    "code_lines": 28,
+    "functions": 1,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/retention/registry.py",
+    "language": "Python",
+    "lines": 99,
+    "code_lines": 73,
+    "functions": 5,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/retention/tasks.py",
+    "language": "Python",
+    "lines": 21,
+    "code_lines": 14,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/templates/retention/retention_rules.html",
+    "language": "HTML templates",
+    "lines": 9,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/tests/conftest.py",
+    "language": "Python",
+    "lines": 27,
+    "code_lines": 21,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/tests/test_engine.py",
+    "language": "Python",
+    "lines": 336,
+    "code_lines": 266,
+    "functions": 18,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/tests/test_management_command.py",
+    "language": "Python",
+    "lines": 75,
+    "code_lines": 54,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/tests/test_menu.py",
+    "language": "Python",
+    "lines": 46,
+    "code_lines": 31,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/tests/test_migrations.py",
+    "language": "Python",
+    "lines": 46,
+    "code_lines": 32,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/tests/test_models.py",
+    "language": "Python",
+    "lines": 31,
+    "code_lines": 25,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/tests/test_registry.py",
+    "language": "Python",
+    "lines": 115,
+    "code_lines": 74,
+    "functions": 11,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/tests/test_tasks.py",
+    "language": "Python",
+    "lines": 26,
+    "code_lines": 17,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/tests/test_views.py",
+    "language": "Python",
+    "lines": 102,
+    "code_lines": 76,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/urls.py",
+    "language": "Python",
+    "lines": 12,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/retention/views.py",
+    "language": "Python",
+    "lines": 60,
+    "code_lines": 44,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/admin.py",
+    "language": "Python",
+    "lines": 45,
+    "code_lines": 31,
+    "functions": 2,
+    "classes": 3
+  },
+  {
+    "path": "src/weyfinder/scheduling/apps.py",
+    "language": "Python",
+    "lines": 18,
+    "code_lines": 12,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/scheduling/group_permissions.py",
+    "language": "Python",
+    "lines": 14,
+    "code_lines": 10,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/menu.py",
+    "language": "Python",
+    "lines": 20,
+    "code_lines": 16,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/migrations/0001_initial.py",
+    "language": "Python",
+    "lines": 73,
+    "code_lines": 68,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/scheduling/migrations/0002_register_scheduled_task_digest.py",
+    "language": "Python",
+    "lines": 61,
+    "code_lines": 45,
+    "functions": 3,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/scheduling/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/models.py",
+    "language": "Python",
+    "lines": 80,
+    "code_lines": 59,
+    "functions": 3,
+    "classes": 6
+  },
+  {
+    "path": "src/weyfinder/scheduling/signals.py",
+    "language": "Python",
+    "lines": 42,
+    "code_lines": 33,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/tasks.py",
+    "language": "Python",
+    "lines": 123,
+    "code_lines": 105,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/templates/scheduling/email/task_digest.html",
+    "language": "HTML templates",
+    "lines": 37,
+    "code_lines": 33,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/templates/scheduling/scheduled_task.html",
+    "language": "HTML templates",
+    "lines": 9,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/templates/scheduling/scheduled_tasks.html",
+    "language": "HTML templates",
+    "lines": 9,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/tests/conftest.py",
+    "language": "Python",
+    "lines": 6,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/tests/test_admin.py",
+    "language": "Python",
+    "lines": 40,
+    "code_lines": 27,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/tests/test_menu.py",
+    "language": "Python",
+    "lines": 46,
+    "code_lines": 31,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/tests/test_migrations.py",
+    "language": "Python",
+    "lines": 90,
+    "code_lines": 63,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/tests/test_models.py",
+    "language": "Python",
+    "lines": 65,
+    "code_lines": 44,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/tests/test_signals.py",
+    "language": "Python",
+    "lines": 87,
+    "code_lines": 61,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/tests/test_tasks.py",
+    "language": "Python",
+    "lines": 194,
+    "code_lines": 138,
+    "functions": 13,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/tests/test_utils.py",
+    "language": "Python",
+    "lines": 52,
+    "code_lines": 40,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/tests/test_views.py",
+    "language": "Python",
+    "lines": 161,
+    "code_lines": 113,
+    "functions": 12,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/urls.py",
+    "language": "Python",
+    "lines": 14,
+    "code_lines": 11,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/utils.py",
+    "language": "Python",
+    "lines": 29,
+    "code_lines": 23,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/scheduling/views.py",
+    "language": "Python",
+    "lines": 88,
+    "code_lines": 72,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/js/source_field.js",
+    "language": "JavaScript",
+    "lines": 24,
+    "code_lines": 20,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/js/weyfinder.js",
+    "language": "JavaScript",
+    "lines": 483,
+    "code_lines": 405,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/public.scss",
+    "language": "SCSS",
+    "lines": 176,
+    "code_lines": 147,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder.scss",
+    "language": "SCSS",
+    "lines": 7,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_alert.scss",
+    "language": "SCSS",
+    "lines": 11,
+    "code_lines": 10,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_avatars.scss",
+    "language": "SCSS",
+    "lines": 131,
+    "code_lines": 102,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_badge.scss",
+    "language": "SCSS",
+    "lines": 34,
+    "code_lines": 28,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_breadcrumbs.scss",
+    "language": "SCSS",
+    "lines": 48,
+    "code_lines": 37,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_button-group.scss",
+    "language": "SCSS",
+    "lines": 12,
+    "code_lines": 10,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_buttons.scss",
+    "language": "SCSS",
+    "lines": 241,
+    "code_lines": 211,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_cards.scss",
+    "language": "SCSS",
+    "lines": 63,
+    "code_lines": 42,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_dark-version.scss",
+    "language": "SCSS",
+    "lines": 309,
+    "code_lines": 261,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_dropdown.scss",
+    "language": "SCSS",
+    "lines": 330,
+    "code_lines": 290,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_dropup.scss",
+    "language": "SCSS",
+    "lines": 41,
+    "code_lines": 38,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_fixed-plugin.scss",
+    "language": "SCSS",
+    "lines": 60,
+    "code_lines": 57,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_footer.scss",
+    "language": "SCSS",
+    "lines": 14,
+    "code_lines": 13,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_forms.scss",
+    "language": "SCSS",
+    "lines": 52,
+    "code_lines": 41,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_gradients.scss",
+    "language": "SCSS",
+    "lines": 18,
+    "code_lines": 15,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_header.scss",
+    "language": "SCSS",
+    "lines": 25,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_info-areas.scss",
+    "language": "SCSS",
+    "lines": 175,
+    "code_lines": 152,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_misc.scss",
+    "language": "SCSS",
+    "lines": 335,
+    "code_lines": 275,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_nav.scss",
+    "language": "SCSS",
+    "lines": 138,
+    "code_lines": 138,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_navbar-vertical.scss",
+    "language": "SCSS",
+    "lines": 789,
+    "code_lines": 704,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_navbar.scss",
+    "language": "SCSS",
+    "lines": 216,
+    "code_lines": 189,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_pagination.scss",
+    "language": "SCSS",
+    "lines": 65,
+    "code_lines": 59,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_popovers.scss",
+    "language": "SCSS",
+    "lines": 10,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_progress.scss",
+    "language": "SCSS",
+    "lines": 15,
+    "code_lines": 13,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_rtl.scss",
+    "language": "SCSS",
+    "lines": 145,
+    "code_lines": 124,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_social-buttons.scss",
+    "language": "SCSS",
+    "lines": 42,
+    "code_lines": 42,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_tables.scss",
+    "language": "SCSS",
+    "lines": 37,
+    "code_lines": 31,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_tilt.scss",
+    "language": "SCSS",
+    "lines": 11,
+    "code_lines": 10,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_timeline.scss",
+    "language": "SCSS",
+    "lines": 131,
+    "code_lines": 101,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_tooltips.scss",
+    "language": "SCSS",
+    "lines": 9,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_typography.scss",
+    "language": "SCSS",
+    "lines": 313,
+    "code_lines": 267,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_utilities-extend.scss",
+    "language": "SCSS",
+    "lines": 11,
+    "code_lines": 10,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_utilities.scss",
+    "language": "SCSS",
+    "lines": 813,
+    "code_lines": 812,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/_variables.scss",
+    "language": "SCSS",
+    "lines": 1627,
+    "code_lines": 1311,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/cards/card-background.scss",
+    "language": "SCSS",
+    "lines": 87,
+    "code_lines": 77,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/custom/_styles.scss",
+    "language": "SCSS",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/custom/_variables.scss",
+    "language": "SCSS",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/forms/_form-check.scss",
+    "language": "SCSS",
+    "lines": 82,
+    "code_lines": 70,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/forms/_form-select.scss",
+    "language": "SCSS",
+    "lines": 3,
+    "code_lines": 3,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/forms/_form-switch.scss",
+    "language": "SCSS",
+    "lines": 30,
+    "code_lines": 27,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/forms/_forms.scss",
+    "language": "SCSS",
+    "lines": 6,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/forms/_input-group.scss",
+    "language": "SCSS",
+    "lines": 69,
+    "code_lines": 59,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/forms/_inputs.scss",
+    "language": "SCSS",
+    "lines": 29,
+    "code_lines": 24,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/forms/_labels.scss",
+    "language": "SCSS",
+    "lines": 12,
+    "code_lines": 11,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/mixins/_badge.scss",
+    "language": "SCSS",
+    "lines": 12,
+    "code_lines": 11,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/mixins/_colored-shadows.scss",
+    "language": "SCSS",
+    "lines": 5,
+    "code_lines": 5,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/mixins/_hover.scss",
+    "language": "SCSS",
+    "lines": 27,
+    "code_lines": 23,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/mixins/_social-buttons.scss",
+    "language": "SCSS",
+    "lines": 46,
+    "code_lines": 40,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/mixins/mixins.scss",
+    "language": "SCSS",
+    "lines": 4,
+    "code_lines": 4,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/plugins/free/_flatpickr.scss",
+    "language": "SCSS",
+    "lines": 876,
+    "code_lines": 858,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/plugins/free/_nouislider.scss",
+    "language": "SCSS",
+    "lines": 298,
+    "code_lines": 295,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/plugins/free/_perfect-scrollbar.scss",
+    "language": "SCSS",
+    "lines": 116,
+    "code_lines": 105,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/plugins/free/_prism.scss",
+    "language": "SCSS",
+    "lines": 142,
+    "code_lines": 122,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/plugins/free/_swiper.scss",
+    "language": "SCSS",
+    "lines": 654,
+    "code_lines": 646,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/plugins/free/plugins.scss",
+    "language": "SCSS",
+    "lines": 5,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/theme.scss",
+    "language": "SCSS",
+    "lines": 61,
+    "code_lines": 50,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_animations.scss",
+    "language": "SCSS",
+    "lines": 45,
+    "code_lines": 37,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_avatars.scss",
+    "language": "SCSS",
+    "lines": 31,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_badge.scss",
+    "language": "SCSS",
+    "lines": 38,
+    "code_lines": 31,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_breadcrumb.scss",
+    "language": "SCSS",
+    "lines": 5,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_cards-extend.scss",
+    "language": "SCSS",
+    "lines": 28,
+    "code_lines": 27,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_cards.scss",
+    "language": "SCSS",
+    "lines": 62,
+    "code_lines": 51,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_choices.scss",
+    "language": "SCSS",
+    "lines": 8,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_dark-version.scss",
+    "language": "SCSS",
+    "lines": 10,
+    "code_lines": 10,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_dropdowns.scss",
+    "language": "SCSS",
+    "lines": 55,
+    "code_lines": 42,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_fixed-plugin.scss",
+    "language": "SCSS",
+    "lines": 7,
+    "code_lines": 7,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_form-switch.scss",
+    "language": "SCSS",
+    "lines": 3,
+    "code_lines": 3,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_full-calendar.scss",
+    "language": "SCSS",
+    "lines": 5,
+    "code_lines": 4,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_header.scss",
+    "language": "SCSS",
+    "lines": 24,
+    "code_lines": 21,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_info-areas.scss",
+    "language": "SCSS",
+    "lines": 32,
+    "code_lines": 28,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_misc-extend.scss",
+    "language": "SCSS",
+    "lines": 48,
+    "code_lines": 36,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_misc.scss",
+    "language": "SCSS",
+    "lines": 54,
+    "code_lines": 39,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_navbar-vertical.scss",
+    "language": "SCSS",
+    "lines": 67,
+    "code_lines": 62,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_navbar.scss",
+    "language": "SCSS",
+    "lines": 17,
+    "code_lines": 15,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_pagination.scss",
+    "language": "SCSS",
+    "lines": 18,
+    "code_lines": 15,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_rtl.scss",
+    "language": "SCSS",
+    "lines": 1,
+    "code_lines": 1,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_social-buttons.scss",
+    "language": "SCSS",
+    "lines": 28,
+    "code_lines": 27,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_table.scss",
+    "language": "SCSS",
+    "lines": 19,
+    "code_lines": 16,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_timeline.scss",
+    "language": "SCSS",
+    "lines": 19,
+    "code_lines": 15,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_utilities-extend.scss",
+    "language": "SCSS",
+    "lines": 22,
+    "code_lines": 18,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_utilities.scss",
+    "language": "SCSS",
+    "lines": 198,
+    "code_lines": 180,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/static/scss/weyfinder/variables/_virtual-reality.scss",
+    "language": "SCSS",
+    "lines": 5,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/templates/account/login.html",
+    "language": "HTML templates",
+    "lines": 67,
+    "code_lines": 65,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/templates/socialaccount/snippets/login.html",
+    "language": "HTML templates",
+    "lines": 8,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/templates/socialaccount/snippets/provider_list.html",
+    "language": "HTML templates",
+    "lines": 16,
+    "code_lines": 16,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/userprofile/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/userprofile/apps.py",
+    "language": "Python",
+    "lines": 9,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/userprofile/forms.py",
+    "language": "Python",
+    "lines": 44,
+    "code_lines": 34,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/userprofile/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/userprofile/templates/userprofile/profile.html",
+    "language": "HTML templates",
+    "lines": 704,
+    "code_lines": 701,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/userprofile/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/userprofile/tests/test_views.py",
+    "language": "Python",
+    "lines": 203,
+    "code_lines": 159,
+    "functions": 10,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/userprofile/urls.py",
+    "language": "Python",
+    "lines": 9,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/userprofile/views.py",
+    "language": "Python",
+    "lines": 68,
+    "code_lines": 56,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/admin.py",
+    "language": "Python",
+    "lines": 104,
+    "code_lines": 76,
+    "functions": 0,
+    "classes": 8
+  },
+  {
+    "path": "src/weyfinder/volunteering/apps.py",
+    "language": "Python",
+    "lines": 30,
+    "code_lines": 24,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/checks.py",
+    "language": "Python",
+    "lines": 33,
+    "code_lines": 29,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/fixtures/roles.yaml",
+    "language": "YAML",
+    "lines": 60,
+    "code_lines": 60,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/fixtures/teams.yaml",
+    "language": "YAML",
+    "lines": 40,
+    "code_lines": 40,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/forms/__init__.py",
+    "language": "Python",
+    "lines": 5,
+    "code_lines": 3,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/forms/applications.py",
+    "language": "Python",
+    "lines": 148,
+    "code_lines": 120,
+    "functions": 4,
+    "classes": 2
+  },
+  {
+    "path": "src/weyfinder/volunteering/forms/leads.py",
+    "language": "Python",
+    "lines": 52,
+    "code_lines": 38,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/forms/settings.py",
+    "language": "Python",
+    "lines": 38,
+    "code_lines": 21,
+    "functions": 0,
+    "classes": 4
+  },
+  {
+    "path": "src/weyfinder/volunteering/forms/teams.py",
+    "language": "Python",
+    "lines": 203,
+    "code_lines": 132,
+    "functions": 6,
+    "classes": 14
+  },
+  {
+    "path": "src/weyfinder/volunteering/forms/volunteers.py",
+    "language": "Python",
+    "lines": 125,
+    "code_lines": 88,
+    "functions": 4,
+    "classes": 5
+  },
+  {
+    "path": "src/weyfinder/volunteering/forms/widgets.py",
+    "language": "Python",
+    "lines": 36,
+    "code_lines": 28,
+    "functions": 1,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/group_permissions.py",
+    "language": "Python",
+    "lines": 47,
+    "code_lines": 42,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/group_rules.py",
+    "language": "Python",
+    "lines": 71,
+    "code_lines": 50,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/help/applications.md",
+    "language": "Markdown",
+    "lines": 51,
+    "code_lines": 39,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/help/leads.md",
+    "language": "Markdown",
+    "lines": 50,
+    "code_lines": 36,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/help/teams.md",
+    "language": "Markdown",
+    "lines": 61,
+    "code_lines": 45,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/help/volunteer-roles.md",
+    "language": "Markdown",
+    "lines": 40,
+    "code_lines": 30,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/help/volunteers.md",
+    "language": "Markdown",
+    "lines": 83,
+    "code_lines": 61,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/importing.py",
+    "language": "Python",
+    "lines": 468,
+    "code_lines": 382,
+    "functions": 18,
+    "classes": 5
+  },
+  {
+    "path": "src/weyfinder/volunteering/linking.py",
+    "language": "Python",
+    "lines": 27,
+    "code_lines": 18,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/management/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/management/commands/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/management/commands/import_volunteers.py",
+    "language": "Python",
+    "lines": 63,
+    "code_lines": 50,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/menu.py",
+    "language": "Python",
+    "lines": 92,
+    "code_lines": 79,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/metrics.py",
+    "language": "Python",
+    "lines": 164,
+    "code_lines": 128,
+    "functions": 9,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0001_initial.py",
+    "language": "Python",
+    "lines": 276,
+    "code_lines": 271,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0002_volunteer_member.py",
+    "language": "Python",
+    "lines": 19,
+    "code_lines": 15,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0003_alter_application_address_line_2_alter_lead_outcome_and_more.py",
+    "language": "Python",
+    "lines": 27,
+    "code_lines": 23,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0004_team_owner.py",
+    "language": "Python",
+    "lines": 21,
+    "code_lines": 17,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0005_dashboard.py",
+    "language": "Python",
+    "lines": 19,
+    "code_lines": 15,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0006_volunteerrole_rejected_reason_and_more.py",
+    "language": "Python",
+    "lines": 31,
+    "code_lines": 27,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0007_alter_volunteer_options.py",
+    "language": "Python",
+    "lines": 16,
+    "code_lines": 12,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0008_volunteer_retired_by.py",
+    "language": "Python",
+    "lines": 23,
+    "code_lines": 19,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0009_alter_application_options_alter_lead_options_and_more.py",
+    "language": "Python",
+    "lines": 31,
+    "code_lines": 27,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0010_source_application_source_detail_lead_source_detail_and_more.py",
+    "language": "Python",
+    "lines": 60,
+    "code_lines": 56,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0011_alter_role_options.py",
+    "language": "Python",
+    "lines": 16,
+    "code_lines": 12,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0012_remove_leadcomment_comment_by_and_more.py",
+    "language": "Python",
+    "lines": 26,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0013_alter_volunteer_options_profile_facebook_and_more.py",
+    "language": "Python",
+    "lines": 42,
+    "code_lines": 38,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0014_lead_conversion_reminder_sent_at.py",
+    "language": "Python",
+    "lines": 17,
+    "code_lines": 13,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0015_register_lead_conversion_reminder.py",
+    "language": "Python",
+    "lines": 47,
+    "code_lines": 36,
+    "functions": 2,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0016_alter_role_options_role_groups.py",
+    "language": "Python",
+    "lines": 32,
+    "code_lines": 28,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0017_volunteer_sso_email.py",
+    "language": "Python",
+    "lines": 26,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0018_wf_245_optional_date_of_birth.py",
+    "language": "Python",
+    "lines": 23,
+    "code_lines": 18,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0019_wf_239_background_skills_interests.py",
+    "language": "Python",
+    "lines": 38,
+    "code_lines": 33,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0020_wf_241_application_volunteer_link.py",
+    "language": "Python",
+    "lines": 23,
+    "code_lines": 19,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0021_volunteer_dismissed_at_volunteer_dismissed_by.py",
+    "language": "Python",
+    "lines": 28,
+    "code_lines": 24,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0022_role_requires_membership.py",
+    "language": "Python",
+    "lines": 25,
+    "code_lines": 21,
+    "functions": 0,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/0023_telephone_number_phonenumberfield.py",
+    "language": "Python",
+    "lines": 66,
+    "code_lines": 53,
+    "functions": 2,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/migrations/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/models.py",
+    "language": "Python",
+    "lines": 907,
+    "code_lines": 738,
+    "functions": 41,
+    "classes": 16
+  },
+  {
+    "path": "src/weyfinder/volunteering/retention.py",
+    "language": "Python",
+    "lines": 162,
+    "code_lines": 140,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/signals.py",
+    "language": "Python",
+    "lines": 108,
+    "code_lines": 85,
+    "functions": 4,
+    "classes": 1
+  },
+  {
+    "path": "src/weyfinder/volunteering/tasks.py",
+    "language": "Python",
+    "lines": 196,
+    "code_lines": 158,
+    "functions": 11,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/_source.html",
+    "language": "HTML templates",
+    "lines": 15,
+    "code_lines": 15,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/applications/application.html",
+    "language": "HTML templates",
+    "lines": 158,
+    "code_lines": 156,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/applications/progress_form.html",
+    "language": "HTML templates",
+    "lines": 30,
+    "code_lines": 29,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/available_roles/available_role.html",
+    "language": "HTML templates",
+    "lines": 38,
+    "code_lines": 37,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/available_roles/request_role_form.html",
+    "language": "HTML templates",
+    "lines": 24,
+    "code_lines": 23,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/dashboard/dashboard.html",
+    "language": "HTML templates",
+    "lines": 16,
+    "code_lines": 13,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/email/application.html",
+    "language": "HTML templates",
+    "lines": 6,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/email/application_thankyou.html",
+    "language": "HTML templates",
+    "lines": 10,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/email/lead.html",
+    "language": "HTML templates",
+    "lines": 6,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/email/lead_conversion.html",
+    "language": "HTML templates",
+    "lines": 9,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/email/lead_conversion_reminder.html",
+    "language": "HTML templates",
+    "lines": 10,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/email/lead_thankyou.html",
+    "language": "HTML templates",
+    "lines": 10,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/email/volunteer_last_role_lost.html",
+    "language": "HTML templates",
+    "lines": 6,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/email/volunteer_role.html",
+    "language": "HTML templates",
+    "lines": 6,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/email/volunteer_role_approved.html",
+    "language": "HTML templates",
+    "lines": 6,
+    "code_lines": 5,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/email/volunteer_role_rejected.html",
+    "language": "HTML templates",
+    "lines": 10,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/email/volunteer_role_welcome.html",
+    "language": "HTML templates",
+    "lines": 14,
+    "code_lines": 13,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/leads/lead.html",
+    "language": "HTML templates",
+    "lines": 119,
+    "code_lines": 118,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/leads/leads.html",
+    "language": "HTML templates",
+    "lines": 17,
+    "code_lines": 14,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/public/application_confirmation.html",
+    "language": "HTML templates",
+    "lines": 65,
+    "code_lines": 55,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/public/application_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 21,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/public/lead_confirmation.html",
+    "language": "HTML templates",
+    "lines": 15,
+    "code_lines": 14,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/public/lead_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 21,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/public/open_roles.html",
+    "language": "HTML templates",
+    "lines": 31,
+    "code_lines": 30,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/settings/_toolbars/sources.html",
+    "language": "HTML templates",
+    "lines": 4,
+    "code_lines": 4,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/settings/edit_source_active_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/settings/edit_source_name_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/settings/edit_source_requires_detail_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/settings/new_source_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/settings/settings.html",
+    "language": "HTML templates",
+    "lines": 9,
+    "code_lines": 8,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/settings/source.html",
+    "language": "HTML templates",
+    "lines": 85,
+    "code_lines": 84,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/_toolbars/members.html",
+    "language": "HTML templates",
+    "lines": 4,
+    "code_lines": 4,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/_toolbars/roles.html",
+    "language": "HTML templates",
+    "lines": 4,
+    "code_lines": 4,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/_toolbars/teams.html",
+    "language": "HTML templates",
+    "lines": 4,
+    "code_lines": 4,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/add_member_form.html",
+    "language": "HTML templates",
+    "lines": 24,
+    "code_lines": 23,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/edit_level_form.html",
+    "language": "HTML templates",
+    "lines": 24,
+    "code_lines": 23,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/edit_owner_form.html",
+    "language": "HTML templates",
+    "lines": 51,
+    "code_lines": 50,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/edit_role_active_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/edit_role_description_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/edit_role_groups_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/edit_role_name_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/edit_role_recruiting_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/edit_role_requires_membership_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/new_role_form.html",
+    "language": "HTML templates",
+    "lines": 24,
+    "code_lines": 23,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/new_team_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/remove_form.html",
+    "language": "HTML templates",
+    "lines": 24,
+    "code_lines": 23,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/review_form.html",
+    "language": "HTML templates",
+    "lines": 41,
+    "code_lines": 40,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/role.html",
+    "language": "HTML templates",
+    "lines": 173,
+    "code_lines": 172,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/team.html",
+    "language": "HTML templates",
+    "lines": 52,
+    "code_lines": 51,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/teams/teams.html",
+    "language": "HTML templates",
+    "lines": 11,
+    "code_lines": 9,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/_toolbars/roles.html",
+    "language": "HTML templates",
+    "lines": 4,
+    "code_lines": 4,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/_toolbars/volunteers.html",
+    "language": "HTML templates",
+    "lines": 4,
+    "code_lines": 4,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/add_role_form.html",
+    "language": "HTML templates",
+    "lines": 37,
+    "code_lines": 36,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/directory_volunteer.html",
+    "language": "HTML templates",
+    "lines": 47,
+    "code_lines": 46,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/dismiss_form.html",
+    "language": "HTML templates",
+    "lines": 49,
+    "code_lines": 48,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/edit_social_links_form.html",
+    "language": "HTML templates",
+    "lines": 24,
+    "code_lines": 23,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/link_member_confirm.html",
+    "language": "HTML templates",
+    "lines": 45,
+    "code_lines": 44,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/link_member_search.html",
+    "language": "HTML templates",
+    "lines": 56,
+    "code_lines": 55,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/new_volunteer_choice.html",
+    "language": "HTML templates",
+    "lines": 54,
+    "code_lines": 53,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/new_volunteer_from_member_confirm.html",
+    "language": "HTML templates",
+    "lines": 27,
+    "code_lines": 26,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/new_volunteer_from_member_search.html",
+    "language": "HTML templates",
+    "lines": 54,
+    "code_lines": 53,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/new_volunteer_manual_form.html",
+    "language": "HTML templates",
+    "lines": 23,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/retire_form.html",
+    "language": "HTML templates",
+    "lines": 56,
+    "code_lines": 55,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/volunteer.html",
+    "language": "HTML templates",
+    "lines": 169,
+    "code_lines": 168,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templates/volunteering/volunteers/volunteers.html",
+    "language": "HTML templates",
+    "lines": 15,
+    "code_lines": 13,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templatetags/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templatetags/application_notes.py",
+    "language": "Python",
+    "lines": 65,
+    "code_lines": 53,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templatetags/volunteer_notes.py",
+    "language": "Python",
+    "lines": 68,
+    "code_lines": 56,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/templatetags/volunteering.py",
+    "language": "Python",
+    "lines": 19,
+    "code_lines": 14,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/conftest.py",
+    "language": "Python",
+    "lines": 100,
+    "code_lines": 73,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_checks.py",
+    "language": "Python",
+    "lines": 44,
+    "code_lines": 31,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_forms_applications.py",
+    "language": "Python",
+    "lines": 173,
+    "code_lines": 115,
+    "functions": 16,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_forms_leads.py",
+    "language": "Python",
+    "lines": 116,
+    "code_lines": 82,
+    "functions": 9,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_forms_teams.py",
+    "language": "Python",
+    "lines": 157,
+    "code_lines": 109,
+    "functions": 12,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_forms_volunteers.py",
+    "language": "Python",
+    "lines": 79,
+    "code_lines": 56,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_group_rules.py",
+    "language": "Python",
+    "lines": 198,
+    "code_lines": 152,
+    "functions": 14,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_importing.py",
+    "language": "Python",
+    "lines": 476,
+    "code_lines": 372,
+    "functions": 31,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_linking.py",
+    "language": "Python",
+    "lines": 58,
+    "code_lines": 41,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_menu.py",
+    "language": "Python",
+    "lines": 212,
+    "code_lines": 144,
+    "functions": 16,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_metrics.py",
+    "language": "Python",
+    "lines": 244,
+    "code_lines": 164,
+    "functions": 19,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_migrations.py",
+    "language": "Python",
+    "lines": 102,
+    "code_lines": 78,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_models.py",
+    "language": "Python",
+    "lines": 990,
+    "code_lines": 719,
+    "functions": 80,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_models_application_date_of_birth.py",
+    "language": "Python",
+    "lines": 14,
+    "code_lines": 9,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_models_directory_display_name.py",
+    "language": "Python",
+    "lines": 21,
+    "code_lines": 13,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_models_for_acting_user.py",
+    "language": "Python",
+    "lines": 63,
+    "code_lines": 43,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_models_lead_conversion_reminder.py",
+    "language": "Python",
+    "lines": 84,
+    "code_lines": 65,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_models_lead_pending_conversion.py",
+    "language": "Python",
+    "lines": 76,
+    "code_lines": 57,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_models_volunteer_dismiss.py",
+    "language": "Python",
+    "lines": 122,
+    "code_lines": 86,
+    "functions": 9,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_models_volunteer_notes.py",
+    "language": "Python",
+    "lines": 99,
+    "code_lines": 76,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_retention.py",
+    "language": "Python",
+    "lines": 401,
+    "code_lines": 284,
+    "functions": 26,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_signals.py",
+    "language": "Python",
+    "lines": 154,
+    "code_lines": 109,
+    "functions": 11,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_tasks.py",
+    "language": "Python",
+    "lines": 378,
+    "code_lines": 280,
+    "functions": 22,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_templatetags_volunteering.py",
+    "language": "Python",
+    "lines": 19,
+    "code_lines": 15,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_applications.py",
+    "language": "Python",
+    "lines": 993,
+    "code_lines": 751,
+    "functions": 58,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_applications_date_of_birth.py",
+    "language": "Python",
+    "lines": 44,
+    "code_lines": 36,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_applications_notes.py",
+    "language": "Python",
+    "lines": 116,
+    "code_lines": 90,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_available_roles.py",
+    "language": "Python",
+    "lines": 304,
+    "code_lines": 223,
+    "functions": 19,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_dashboard.py",
+    "language": "Python",
+    "lines": 289,
+    "code_lines": 221,
+    "functions": 17,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_leads.py",
+    "language": "Python",
+    "lines": 684,
+    "code_lines": 503,
+    "functions": 45,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_open_roles.py",
+    "language": "Python",
+    "lines": 67,
+    "code_lines": 46,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_settings.py",
+    "language": "Python",
+    "lines": 320,
+    "code_lines": 216,
+    "functions": 24,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_source_display.py",
+    "language": "Python",
+    "lines": 67,
+    "code_lines": 47,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_teams.py",
+    "language": "Python",
+    "lines": 940,
+    "code_lines": 735,
+    "functions": 48,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_teams_member_sort.py",
+    "language": "Python",
+    "lines": 35,
+    "code_lines": 26,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_teams_notify_last_role_lost.py",
+    "language": "Python",
+    "lines": 83,
+    "code_lines": 67,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_teams_owner.py",
+    "language": "Python",
+    "lines": 275,
+    "code_lines": 213,
+    "functions": 12,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_teams_reactivate_retired_volunteer.py",
+    "language": "Python",
+    "lines": 75,
+    "code_lines": 60,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_teams_redirects.py",
+    "language": "Python",
+    "lines": 111,
+    "code_lines": 91,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_teams_role.py",
+    "language": "Python",
+    "lines": 672,
+    "code_lines": 508,
+    "functions": 37,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers.py",
+    "language": "Python",
+    "lines": 994,
+    "code_lines": 764,
+    "functions": 55,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_create.py",
+    "language": "Python",
+    "lines": 330,
+    "code_lines": 241,
+    "functions": 20,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_directory.py",
+    "language": "Python",
+    "lines": 377,
+    "code_lines": 283,
+    "functions": 23,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_dismiss.py",
+    "language": "Python",
+    "lines": 171,
+    "code_lines": 120,
+    "functions": 11,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_edit_level_gating.py",
+    "language": "Python",
+    "lines": 27,
+    "code_lines": 21,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_joined_filter.py",
+    "language": "Python",
+    "lines": 107,
+    "code_lines": 83,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_link_member.py",
+    "language": "Python",
+    "lines": 326,
+    "code_lines": 261,
+    "functions": 15,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_member_link.py",
+    "language": "Python",
+    "lines": 42,
+    "code_lines": 28,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_notes.py",
+    "language": "Python",
+    "lines": 156,
+    "code_lines": 120,
+    "functions": 8,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_notes_rollup.py",
+    "language": "Python",
+    "lines": 125,
+    "code_lines": 97,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_notify_last_role_lost.py",
+    "language": "Python",
+    "lines": 45,
+    "code_lines": 33,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_reactivate_retired_volunteer.py",
+    "language": "Python",
+    "lines": 39,
+    "code_lines": 31,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_requires_membership_filter.py",
+    "language": "Python",
+    "lines": 95,
+    "code_lines": 69,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_retired_default_hidden.py",
+    "language": "Python",
+    "lines": 46,
+    "code_lines": 34,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_search_and_team_filter.py",
+    "language": "Python",
+    "lines": 97,
+    "code_lines": 74,
+    "functions": 5,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_social_links.py",
+    "language": "Python",
+    "lines": 106,
+    "code_lines": 75,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/tests/test_views_volunteers_without_roles_status_agnostic.py",
+    "language": "Python",
+    "lines": 42,
+    "code_lines": 30,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/urls/__init__.py",
+    "language": "Python",
+    "lines": 14,
+    "code_lines": 12,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/urls/applications.py",
+    "language": "Python",
+    "lines": 25,
+    "code_lines": 22,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/urls/available_roles.py",
+    "language": "Python",
+    "lines": 19,
+    "code_lines": 16,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/urls/dashboard.py",
+    "language": "Python",
+    "lines": 9,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/urls/leads.py",
+    "language": "Python",
+    "lines": 20,
+    "code_lines": 17,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/urls/open_roles.py",
+    "language": "Python",
+    "lines": 9,
+    "code_lines": 6,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/urls/settings.py",
+    "language": "Python",
+    "lines": 26,
+    "code_lines": 23,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/urls/teams.py",
+    "language": "Python",
+    "lines": 64,
+    "code_lines": 61,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/urls/volunteers.py",
+    "language": "Python",
+    "lines": 68,
+    "code_lines": 65,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/__init__.py",
+    "language": "Python",
+    "lines": 14,
+    "code_lines": 12,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/applications.py",
+    "language": "Python",
+    "lines": 382,
+    "code_lines": 329,
+    "functions": 10,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/available_roles.py",
+    "language": "Python",
+    "lines": 132,
+    "code_lines": 115,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/dashboard.py",
+    "language": "Python",
+    "lines": 175,
+    "code_lines": 157,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/leads.py",
+    "language": "Python",
+    "lines": 258,
+    "code_lines": 217,
+    "functions": 9,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/open_roles.py",
+    "language": "Python",
+    "lines": 17,
+    "code_lines": 12,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/settings.py",
+    "language": "Python",
+    "lines": 136,
+    "code_lines": 105,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/teams.py",
+    "language": "Python",
+    "lines": 766,
+    "code_lines": 621,
+    "functions": 22,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/volunteers/__init__.py",
+    "language": "Python",
+    "lines": 46,
+    "code_lines": 43,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/volunteers/_member_search.py",
+    "language": "Python",
+    "lines": 24,
+    "code_lines": 18,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/volunteers/detail.py",
+    "language": "Python",
+    "lines": 424,
+    "code_lines": 358,
+    "functions": 11,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/volunteers/directory.py",
+    "language": "Python",
+    "lines": 95,
+    "code_lines": 84,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/volunteers/listing.py",
+    "language": "Python",
+    "lines": 363,
+    "code_lines": 309,
+    "functions": 13,
+    "classes": 0
+  },
+  {
+    "path": "src/weyfinder/volunteering/views/volunteers/new.py",
+    "language": "Python",
+    "lines": 218,
+    "code_lines": 188,
+    "functions": 6,
+    "classes": 0
+  },
+  {
+    "path": "tests/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/__init__.py",
+    "language": "Python",
+    "lines": 0,
+    "code_lines": 0,
+    "functions": 0,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/conftest.py",
+    "language": "Python",
+    "lines": 151,
+    "code_lines": 124,
+    "functions": 7,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_auth_login.py",
+    "language": "Python",
+    "lines": 27,
+    "code_lines": 19,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_dashboard_routing.py",
+    "language": "Python",
+    "lines": 38,
+    "code_lines": 27,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_memberpress_review_flags.py",
+    "language": "Python",
+    "lines": 123,
+    "code_lines": 103,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_membership_dashboard.py",
+    "language": "Python",
+    "lines": 57,
+    "code_lines": 44,
+    "functions": 2,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_public_navbar.py",
+    "language": "Python",
+    "lines": 93,
+    "code_lines": 72,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_responsive_sidenav.py",
+    "language": "Python",
+    "lines": 48,
+    "code_lines": 36,
+    "functions": 3,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_userprofile_view.py",
+    "language": "Python",
+    "lines": 43,
+    "code_lines": 35,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_volunteer_self_service.py",
+    "language": "Python",
+    "lines": 125,
+    "code_lines": 109,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_volunteering_create_volunteer.py",
+    "language": "Python",
+    "lines": 96,
+    "code_lines": 82,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_volunteering_direct_application.py",
+    "language": "Python",
+    "lines": 55,
+    "code_lines": 45,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_volunteering_lead_to_volunteer.py",
+    "language": "Python",
+    "lines": 169,
+    "code_lines": 141,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_volunteering_open_roles.py",
+    "language": "Python",
+    "lines": 53,
+    "code_lines": 42,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "tests/e2e/test_volunteering_team_management.py",
+    "language": "Python",
+    "lines": 251,
+    "code_lines": 214,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "tests/test_auth_models_user.py",
+    "language": "Python",
+    "lines": 19,
+    "code_lines": 15,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "path": "tests/test_auth_urls.py",
+    "language": "Python",
+    "lines": 91,
+    "code_lines": 76,
+    "functions": 5,
+    "classes": 0
+  }
+]
